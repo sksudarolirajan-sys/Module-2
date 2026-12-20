@@ -16,7 +16,8 @@ To write a Python program that defines a function which accepts two values and r
 
 
 ## Output
-<img width="847" height="307" alt="image" src="https://github.com/user-attachments/assets/8c0f7bfb-40fe-457d-8088-06c0b8d0de6e" />
+
+<img width="855" height="346" alt="image" src="https://github.com/user-attachments/assets/a2d547f0-599a-4081-83b7-9289507fbd11" />
 
 ## Result
 
